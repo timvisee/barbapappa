@@ -258,8 +258,8 @@ class EmailController extends Controller {
      */
     public function delete($userId, $emailId) {
         // Get the selected email address and user from middleware
-        $email = \Request::get('user')->emails()->findOrFail($emailId);
         $user = \Request::get('user');
+        $email = $user->emails()->findOrFail($emailId);
 
         // Count the number of verified e-mail addresses left after this
         // deletion
@@ -297,8 +297,8 @@ class EmailController extends Controller {
      */
     public function doDelete($userId, $emailId) {
         // Get the selected email address and user
-        $email = \Request::get('user')->emails()->findOrFail($emailId);
         $user = \Request::get('user');
+        $email = $user->emails()->findOrFail($emailId);
 
         // Count the number of verified e-mail addresses left after this
         // deletion
