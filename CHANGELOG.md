@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.16 (2026-12-06)
+
+- Fix users being able to reverify or delete e-mail addresses of other users
+
 ## 0.2.15 (2026-11-10)
 
 - Fix error when saving bunq account with large API context, increase database column size
